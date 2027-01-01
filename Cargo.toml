@@ -15,12 +15,12 @@ chrono = { version = "0.4", default-features = false, features = [
 ] }
 clap = { version = "4", features = ["cargo", "derive"] }
 color-eyre = "0.6"
-figment = { version = "0.10", features = ["env", "toml", "test"] }
+figment = { version = "0.11", features = ["env", "toml", "test"] }
 figment_file_provider_adapter = "0.1"
 hickory-resolver = "0.26"
 humantime = "2"
 humantime-serde = "1"
-itertools = "0.15"
+itertools = "0.16"
 native-tls = { version = "0.2", features = ["vendored"] }
 once_cell = "1"
 reqwest = { version = "0.13", features = ["blocking", "json"] }
@@ -42,7 +42,7 @@ directories = "6"
 libsqlite3-sys = { version = "0", features = ["bundled"]}
 
 # Web server dependencies
-aide = { git = "https://github.com/tamasfe/aide", rev = "985cfa5d78a2f9503324eaa7a62aba9859072d8d", features = [
+aide = { git = "https://github.com/tamasfe/aide", rev = "217138cd866f6197f4b27d1e7234c80386fc07d5", features = [
     "redoc",
     "axum",
     "axum-extra",
